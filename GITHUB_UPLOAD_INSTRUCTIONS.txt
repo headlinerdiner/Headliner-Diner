@@ -1,0 +1,44 @@
+ИНСТРУКЦИЯ: КАК ЗАГРУЗИТЬ САЙТ НА GITHUB
+==========================================
+
+ВАРИАНТ 1: GitHub Desktop (САМЫЙ ПРОСТОЙ)
+------------------------------------------
+1. Скачайте GitHub Desktop: https://desktop.github.com/
+2. Установите программу
+3. Войдите в свой аккаунт GitHub
+4. В программе нажмите: File → Add Local Repository
+5. Выберите папку: A:\headliner_site
+6. Нажмите кнопку "Publish repository"
+7. Готово! Ваш сайт на GitHub
+
+ВАРИАНТ 2: Через веб-сайт GitHub (БЕЗ УСТАНОВКИ)
+--------------------------------------------------
+1. Откройте https://github.com и войдите
+2. Нажмите зеленую кнопку "New" или "+" → "New repository"
+3. Название: headliner-diner (или любое другое)
+4. НЕ ставьте галочки (не добавляйте README, .gitignore, license)
+5. Нажмите "Create repository"
+6. На следующей странице нажмите "uploading an existing file"
+7. Откройте папку A:\headliner_site
+8. Выделите ВСЕ файлы (Ctrl+A) и перетащите их в браузер
+9. Нажмите зеленую кнопку "Commit changes"
+10. Готово! Ваш сайт на GitHub
+
+ВАРИАНТ 3: Установить Git и использовать команды
+--------------------------------------------------
+1. Скачайте Git: https://git-scm.com/download/win
+2. Установите Git (всё время нажимайте "Next")
+3. Закройте и снова откройте PowerShell
+4. В PowerShell выполните команды:
+
+   cd A:\headliner_site
+   git init
+   git add .
+   git commit -m "First commit"
+   git branch -M main
+   git remote add origin https://github.com/YOUR_USERNAME/REPO_NAME.git
+   git push -u origin main
+
+   (Замените YOUR_USERNAME и REPO_NAME на свои данные)
+
+РЕКОМЕНДАЦИЯ: Используйте Вариант 1 или Вариант 2 - они самые простые!
